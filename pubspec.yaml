@@ -1,0 +1,19 @@
+name: flutter_chen_keyboard
+description: A Flutter tool library dedicated to keyboard-related functions, aiming to provide developers with a smoother and smarter keyboard interaction solution
+version: 1.0.0
+homepage: https://github.com/Er-Dong-Chen/flutter_chen_keyboard
+
+topics:
+  - keyboard
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
